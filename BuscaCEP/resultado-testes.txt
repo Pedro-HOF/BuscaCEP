@@ -1,0 +1,12 @@
+OK - GET por CEP e JSON objeto
+OK - Codificação UTF-8 de URL
+OK - GET por endereço e JSON lista
+OK - CEP inexistente - booleano
+OK - CEP inexistente - string
+OK - Lista vazia
+OK - Falha HTTP 503
+OK - Resposta inválida
+OK - Validação de CEP
+OK - Validação de endereço
+OK - Escape Unicode JSON
+11 testes aprovados (servidor local simulado).
