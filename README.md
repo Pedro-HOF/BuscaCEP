@@ -174,7 +174,7 @@ O projeto tem como objetivo aplicar conceitos de comunicação entre sistemas po
 
 ---
 
-**Desenvolvido por Pedro Victor Costa Barbosa**
+**Desenvolvido por Pedro Henrique de Oliveira Fonseca e Pedro Victor Costa Barbosa**
 
 Ciência da Computação – PUC Minas  
 Poços de Caldas – MG | 2026
